@@ -1,0 +1,27 @@
+{
+    "manifest_version": 3,
+    "name": "Canvas AI Helper",
+    "version": "0.1.0",
+    "description": "Sử dụng AI để hỗ trợ làm bài và lưu trữ kết quả trên Canvas LMS.",
+    "permissions": [
+      "storage",      
+      "activeTab",    
+      "scripting"     
+    ],
+    "host_permissions": [
+      "https://lms.vinschool.edu.vn/*" 
+    ],
+    "action": {
+      "default_popup": "popup/popup.html", 
+      "default_icon": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+      }
+    },
+    "icons": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }

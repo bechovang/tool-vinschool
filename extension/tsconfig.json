@@ -1,0 +1,14 @@
+{
+    "compilerOptions": {
+      "target": "es6",                          // Biên dịch ra JavaScript ES6
+      "module": "commonjs",                     // Sử dụng hệ thống module CommonJS
+      "strict": true,                           // Bật tất cả các quy tắc kiểm tra kiểu nghiêm ngặt
+      "esModuleInterop": true,                  // Cho phép tương tác tốt hơn giữa các module
+      "skipLibCheck": true,                     // Bỏ qua việc kiểm tra kiểu của các file thư viện
+      "forceConsistentCasingInFileNames": true, // Đảm bảo tên file được viết nhất quán
+      "outDir": "./dist"                        // Thư mục chứa file sau khi biên dịch
+    },
+    "include": [
+      "src/**/*.ts"                             // Chỉ biên dịch các file .ts trong thư mục src
+    ]
+  }

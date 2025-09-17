@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8"> <!-- DÒNG NÀY SẼ SỬA LỖI FONT -->
+  <title>Canvas AI Helper</title>
+  <style>
+    body { font-family: Arial, sans-serif; width: 300px; padding: 10px; }
+    h3 { text-align: center; }
+    div { margin-bottom: 10px; }
+    label { display: block; margin-bottom: 5px; }
+    input[type="text"] { width: 95%; padding: 5px; }
+    button { width: 100%; padding: 8px; cursor: pointer; border: 1px solid #ccc; background-color: #f0f0f0; }
+    #startButton { background-color: #4CAF50; color: white; font-weight: bold; }
+    #statusText { text-align: center; font-style: italic; color: #555; }
+  </style>
+</head>
+<body>
+  <h3>Canvas AI Helper</h3>
+  <div>
+    <label for="apiKey">Gemini API Key:</label>
+    <input type="text" id="apiKey" placeholder="Dán API Key của bạn vào đây">
+    <button id="saveButton" style="margin-top: 5px;">Lưu Key</button>
+  </div>
+  <hr>
+  <button id="startButton">Bắt đầu Giải</button>
+  <div id="statusText">Vui lòng nhập API Key.</div>
+
+  <script src="../popup.js"></script> <!-- Cập nhật đường dẫn script -->
+</body>
+</html>
